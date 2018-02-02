@@ -1,5 +1,5 @@
 Initially, we want users to be able to do the following:
-* Post about problems that they are interested in solving [#1](../../issues/1)
+* Post about problems that they are interested in solving [#1](../issues/1)
 * See what problems other people are interested in solving
 * Indicate that they agree with an identified problem
 * Engage in discussion about identified problems
