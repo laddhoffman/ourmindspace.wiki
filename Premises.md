@@ -1,6 +1,6 @@
-Establishing shared context is key for effective communication
+Establishing shared context is key for effective communication.
 
-Identifying and elaborating questions is a crucial part of the ideation process
+Identifying and elaborating questions is a crucial part of the ideation process.
 
 Solutions are formed iteratively. One must make a start, and then refine through feedback, consideration, research, and development.
 
