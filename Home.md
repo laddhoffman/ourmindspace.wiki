@@ -1,5 +1,7 @@
 Welcome!
 
-Here we'll outline some concepts that may be important for ourmindspace.
+What we're trying to do is to create a space for shared ideation. See the [Background](Background) page for some more context.
 
-What we're trying to do is to create a space for shared ideation. You can find some more background information [here](Background).
+For some foundational premises, see [Premises](Premises).
+
+For an outline of the intended product, see the [Design](Design) section.
